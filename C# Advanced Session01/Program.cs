@@ -114,16 +114,33 @@
 // What is a generic interface? Write IRepository<T>.  
 //A Generic Interface is an interface that uses a type parameter such as T to work with different data types
 
-interface IRepository<T>
+//interface IRepository<T>
+//{
+//    void Add(T item);
+
+//    T GetById(int id);
+
+//    void Delete(int id);
+//}
+
+
+
+
+#endregion
+
+#region Qusition 7
+// What is the 'struct' constraint? Write an example.
+
+//The struct constraint means that a generic type parameter must be a value type.
+
+class Container<T> where T : struct
 {
-    void Add(T item);
+    public T Value { get; set; }
 
-    T GetById(int id);
-
-    void Delete(int id);
+    public Container(T value)
+    {
+        Value = value;
+    }
 }
-
-
-
 
 #endregion
