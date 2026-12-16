@@ -82,13 +82,30 @@
 
 //A Generic Method is a method that can work with different data types
 
-class Swap<T>( T a, T b)
+//class Swap<T>( T a, T b)
+//{
+//    T temp = a;
+//    T a =  b;
+//    T b = temp;
+//}
+
+
+
+#endregion
+
+#region Qusition 5
+// Write a generic method FindMax<T> that finds maximum value
+
+class Program
 {
-    T temp = a;
-    T a =  b;
-    T b = temp;
-}
+    static T FindMax<T>(T a, T b) where T : IComparable<T>
+    {
+        if (a.CompareTo(b) > 0)
+            return a;
+        else
+            return b;
+    }
 
-
+}    
 
 #endregion
