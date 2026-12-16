@@ -49,28 +49,44 @@
 
 #endregion
 
-#region Qusition 3
+#region Qusition 3 
 //What are multiple type parameters? Write Pair<TKey, 
 //TValue >.
 
 //Multiple Type Parameters mean that a generic class or method can accept more than one data type
 
-class Pair<TKey, TValue>
+//class Pair<TKey, TValue>
+//{
+//    public TKey Key { get; set; }
+//    public TValue Value { get; set; }
+
+//    public Pair(TKey key, TValue value)
+//    {
+//        Key = key;
+//        Value = value;
+//    }
+
+//    public void Display()
+//    {
+//        Console.WriteLine("Key: " + Key);
+//        Console.WriteLine("Value: " + Value);
+//    }
+//}
+
+
+
+#endregion
+
+#region Qusition 4
+//What is a generic method? Write Swap<T> method.
+
+//A Generic Method is a method that can work with different data types
+
+class Swap<T>( T a, T b)
 {
-    public TKey Key { get; set; }
-    public TValue Value { get; set; }
-
-    public Pair(TKey key, TValue value)
-    {
-        Key = key;
-        Value = value;
-    }
-
-    public void Display()
-    {
-        Console.WriteLine("Key: " + Key);
-        Console.WriteLine("Value: " + Value);
-    }
+    T temp = a;
+    T a =  b;
+    T b = temp;
 }
 
 
