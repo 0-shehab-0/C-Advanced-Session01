@@ -133,7 +133,25 @@
 
 //The struct constraint means that a generic type parameter must be a value type.
 
-class Container<T> where T : struct
+//class Container<T> where T : struct
+//{
+//    public T Value { get; set; }
+
+//    public Container(T value)
+//    {
+//        Value = value;
+//    }
+//}
+
+#endregion
+
+#region Qusition 8
+//What is the 'class' constraint? Write an example.
+
+//The class constraint means that a generic type parameter must be a reference type
+
+
+class Container<T> where T : class
 {
     public T Value { get; set; }
 
