@@ -251,34 +251,44 @@
 
 //Multiple Constraints allow us to apply more than one restriction to a generic type parameter using the where keyword
 
-interface IPrintable
-{
-    void Print();
-}
+//interface IPrintable
+//{
+//    void Print();
+//}
 
-class Student : IPrintable
-{
-    public Student()
-    {
-    }
+//class Student : IPrintable
+//{
+//    public Student()
+//    {
+//    }
 
-    public void Print()
-    {
-        Console.WriteLine("Student Printed");
-    }
-}
+//    public void Print()
+//    {
+//        Console.WriteLine("Student Printed");
+//    }
+//}
 
-class Container<T> where T : class, IPrintable, new()
-{
-    public T Create()
-    {
-        T item = new T();
+//class Container<T> where T : class, IPrintable, new()
+//{
+//    public T Create()
+//    {
+//        T item = new T();
 
-        item.Print();
+//        item.Print();
 
-        return item;
-    }
-}
+//        return item;
+//    }
+//}
+
+
+#endregion
+
+#region Quistion 13
+// What does the 'default' keyword do in generics?
+
+//The default keyword returns the default value of a specific data type. It is useful in Generics because we don't always know the type of T
+
+
 
 
 #endregion
