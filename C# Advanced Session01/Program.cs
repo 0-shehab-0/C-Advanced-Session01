@@ -350,3 +350,52 @@
 //A class can inherit from a generic class by specifying the generic type argument or by passing its own type parameter to the base class.
 
 #endregion
+
+#region Quistion 20
+//Complete Exercise - Create a generic Cache<TKey, 
+//TValue > with Add, Get, Remove, Contains, and expiration support. 
+
+class Cache<TKey, TValue>
+{
+    private Dictionary<TKey, (TValue Value, DateTime Expiration)> items
+        = new Dictionary<TKey, (TValue, DateTime)>();
+  
+    public void Add(TKey key, TValue value, int seconds)
+    {
+        DateTime expiration = DateTime.Now.AddSeconds(seconds);
+
+        items[key] = (value, expiration);
+    }
+    public TValue Get(TKey key)
+    {
+        if (Contains(key))
+        {
+            return items[key].Value;
+        }
+
+        return default(TValue);
+    }
+
+    public void Remove(TKey key)
+    {
+        items.Remove(key);
+    }
+
+    public bool Contains(TKey key)
+    {
+        if (!items.ContainsKey(key))
+            return false;
+
+        if (DateTime.Now >= items[key].Expiration)
+        {
+            items.Remove(key);
+            return false;
+        }
+
+        return true;
+    }
+}
+
+
+
+#endregion
