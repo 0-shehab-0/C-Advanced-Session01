@@ -330,3 +330,10 @@
 
 //Contravariance allows us to use a less derived type parent class instead of a more derived type child class when assigning generic interface or delegate references.
 #endregion
+
+#region Quistion 17
+//What is the difference between covariance and 
+//contravariance ?
+
+//Covariance and Contravariance are features in C# Generics that allow conversions between generic types based on inheritance
+#endregion
