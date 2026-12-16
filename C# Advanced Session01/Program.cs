@@ -13,38 +13,66 @@
 #region Qusition 2
 // Write a generic class Container<T> with Add and Get methods
 
-class Container<T>
-{
-    private T item;
+//class Container<T>
+//{
+//    private T item;
 
-    public void Add(T value)
+//    public void Add(T value)
+//    {
+//        item = value;
+//    }
+
+//    public T Get()
+//    {
+//        return item;
+//    }
+//}
+
+//class Program
+//{
+//    static void Main()
+//    {
+//        Container<int> numberContainer = new Container<int>();
+
+//        numberContainer.Add(100);
+
+//        Console.WriteLine(numberContainer.Get());
+
+//        Container<string> nameContainer = new Container<string>();
+
+//        nameContainer.Add("Ahmed");
+
+//        Console.WriteLine(nameContainer.Get());
+//    }
+//}
+
+
+#endregion
+
+#region Qusition 3
+//What are multiple type parameters? Write Pair<TKey, 
+//TValue >.
+
+//Multiple Type Parameters mean that a generic class or method can accept more than one data type
+
+class Pair<TKey, TValue>
+{
+    public TKey Key { get; set; }
+    public TValue Value { get; set; }
+
+    public Pair(TKey key, TValue value)
     {
-        item = value;
+        Key = key;
+        Value = value;
     }
 
-    public T Get()
+    public void Display()
     {
-        return item;
+        Console.WriteLine("Key: " + Key);
+        Console.WriteLine("Value: " + Value);
     }
 }
 
-class Program
-{
-    static void Main()
-    {
-        Container<int> numberContainer = new Container<int>();
-
-        numberContainer.Add(100);
-
-        Console.WriteLine(numberContainer.Get());
-
-        Container<string> nameContainer = new Container<string>();
-
-        nameContainer.Add("Ahmed");
-
-        Console.WriteLine(nameContainer.Get());
-    }
-}
 
 
 #endregion
