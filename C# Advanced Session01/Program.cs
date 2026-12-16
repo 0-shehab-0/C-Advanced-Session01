@@ -9,3 +9,42 @@
 //4. Performance
 
 #endregion
+
+#region Qusition 2
+// Write a generic class Container<T> with Add and Get methods
+
+class Container<T>
+{
+    private T item;
+
+    public void Add(T value)
+    {
+        item = value;
+    }
+
+    public T Get()
+    {
+        return item;
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Container<int> numberContainer = new Container<int>();
+
+        numberContainer.Add(100);
+
+        Console.WriteLine(numberContainer.Get());
+
+        Container<string> nameContainer = new Container<string>();
+
+        nameContainer.Add("Ahmed");
+
+        Console.WriteLine(nameContainer.Get());
+    }
+}
+
+
+#endregion
