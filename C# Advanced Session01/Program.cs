@@ -151,14 +151,39 @@
 //The class constraint means that a generic type parameter must be a reference type
 
 
-class Container<T> where T : class
-{
-    public T Value { get; set; }
+//class Container<T> where T : class
+//{
+//    public T Value { get; set; }
 
-    public Container(T value)
+//    public Container(T value)
+//    {
+//        Value = value;
+//    }
+//}
+
+#endregion
+
+#region Qusition 9
+//What is the 'new()' constraint? Write an example
+
+//The new() constraint ensures that a generic type has a public parameterless constructor
+
+class Container<T> where T : new()
+{
+    public T Create()
     {
-        Value = value;
+        return new T();
     }
 }
+
+class Student
+{
+    public Student()
+    {
+        Console.WriteLine("Student Created");
+    }
+}
+
+
 
 #endregion
