@@ -96,16 +96,34 @@
 #region Qusition 5
 // Write a generic method FindMax<T> that finds maximum value
 
-class Program
-{
-    static T FindMax<T>(T a, T b) where T : IComparable<T>
-    {
-        if (a.CompareTo(b) > 0)
-            return a;
-        else
-            return b;
-    }
+//class Program
+//{
+//    static T FindMax<T>(T a, T b) where T : IComparable<T>
+//    {
+//        if (a.CompareTo(b) > 0)
+//            return a;
+//        else
+//            return b;
+//    }
 
-}    
+//}    
+
+#endregion
+
+#region Qusition 6
+// What is a generic interface? Write IRepository<T>.  
+//A Generic Interface is an interface that uses a type parameter such as T to work with different data types
+
+interface IRepository<T>
+{
+    void Add(T item);
+
+    T GetById(int id);
+
+    void Delete(int id);
+}
+
+
+
 
 #endregion
