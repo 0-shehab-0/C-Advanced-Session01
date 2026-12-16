@@ -343,3 +343,10 @@
 
 //Static members in generic classes belong to the specific constructed type. Each different generic type has its own separate copy of static members
 #endregion
+
+#region Quistion 19
+//How can you inherit from a generic class?
+
+//A class can inherit from a generic class by specifying the generic type argument or by passing its own type parameter to the base class.
+
+#endregion
