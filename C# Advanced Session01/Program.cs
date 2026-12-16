@@ -221,27 +221,64 @@
 //A Base Class Constraint restricts a generic type parameter to a specific base class or any class that inherits from it.
 
 
-class Animal
+//class Animal
+//{
+//    public void Eat()
+//    {
+//        Console.WriteLine("Animal is eating");
+//    }
+//}
+
+//class Dog : Animal
+//{
+//}
+
+//class Container<T> where T : Animal
+//{
+//    public void Display(T item)
+//    {
+//        item.Eat();
+//    }
+//}
+
+
+
+
+#endregion
+
+#region Quistion 12
+//How do you apply multiple constraints? Write an example.
+
+//Multiple Constraints allow us to apply more than one restriction to a generic type parameter using the where keyword
+
+interface IPrintable
 {
-    public void Eat()
+    void Print();
+}
+
+class Student : IPrintable
+{
+    public Student()
     {
-        Console.WriteLine("Animal is eating");
+    }
+
+    public void Print()
+    {
+        Console.WriteLine("Student Printed");
     }
 }
 
-class Dog : Animal
+class Container<T> where T : class, IPrintable, new()
 {
-}
-
-class Container<T> where T : Animal
-{
-    public void Display(T item)
+    public T Create()
     {
-        item.Eat();
+        T item = new T();
+
+        item.Print();
+
+        return item;
     }
 }
-
-
 
 
 #endregion
