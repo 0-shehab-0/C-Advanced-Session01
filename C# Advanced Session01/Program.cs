@@ -337,3 +337,9 @@
 
 //Covariance and Contravariance are features in C# Generics that allow conversions between generic types based on inheritance
 #endregion
+
+#region Quistion 18
+//How do static members work in generic types?
+
+//Static members in generic classes belong to the specific constructed type. Each different generic type has its own separate copy of static members
+#endregion
