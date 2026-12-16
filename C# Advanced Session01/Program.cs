@@ -324,3 +324,9 @@
 
 //Covariance allows us to use a more derived type child class instead of a less derived type parent class when assigning generic interface or delegate references
 #endregion
+
+#region Quistion 16
+//Q16: What is contravariance? Explain the 'in' keyword
+
+//Contravariance allows us to use a less derived type parent class instead of a more derived type child class when assigning generic interface or delegate references.
+#endregion
