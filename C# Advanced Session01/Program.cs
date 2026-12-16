@@ -168,22 +168,50 @@
 
 //The new() constraint ensures that a generic type has a public parameterless constructor
 
-class Container<T> where T : new()
+//class Container<T> where T : new()
+//{
+//    public T Create()
+//    {
+//        return new T();
+//    }
+//}
+
+//class Student
+//{
+//    public Student()
+//    {
+//        Console.WriteLine("Student Created");
+//    }
+//}
+
+
+
+#endregion
+
+#region Qusition 10
+//What is the interface constraint? Write an example
+
+//An Interface Constraint restricts a generic type parameter to types that implement a specific interface.
+
+interface IPrintable
 {
-    public T Create()
+    void Print();
+}
+
+class Student : IPrintable
+{
+    public void Print()
     {
-        return new T();
+        Console.WriteLine("Hello Student");
     }
 }
 
-class Student
+class Container<T> where T : IPrintable
 {
-    public Student()
+    public void Display(T item)
     {
-        Console.WriteLine("Student Created");
+        item.Print();
     }
 }
-
-
 
 #endregion
