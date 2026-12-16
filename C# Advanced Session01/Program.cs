@@ -193,25 +193,55 @@
 
 //An Interface Constraint restricts a generic type parameter to types that implement a specific interface.
 
-interface IPrintable
-{
-    void Print();
-}
+//interface IPrintable
+//{
+//    void Print();
+//}
 
-class Student : IPrintable
+//class Student : IPrintable
+//{
+//    public void Print()
+//    {
+//        Console.WriteLine("Hello Student");
+//    }
+//}
+
+//class Container<T> where T : IPrintable
+//{
+//    public void Display(T item)
+//    {
+//        item.Print();
+//    }
+//}
+
+#endregion
+
+#region Qusition 11
+//What is the base class constraint? Write an example.
+//A Base Class Constraint restricts a generic type parameter to a specific base class or any class that inherits from it.
+
+
+class Animal
 {
-    public void Print()
+    public void Eat()
     {
-        Console.WriteLine("Hello Student");
+        Console.WriteLine("Animal is eating");
     }
 }
 
-class Container<T> where T : IPrintable
+class Dog : Animal
+{
+}
+
+class Container<T> where T : Animal
 {
     public void Display(T item)
     {
-        item.Print();
+        item.Eat();
     }
 }
+
+
+
 
 #endregion
